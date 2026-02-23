@@ -76,9 +76,34 @@ public class Main {
         int totalMixGr = (weightOneBananGr * countBanan) + (weight100MlMilkToGr * (totaleMilkMl / 100)) +
                 (weightIcecreamGr * countIcecream) + (weightEggGr * countEgg);
         double totalMixKg = totalMixGr / 1000.00;
-        System.out.println("Завтрака спортсмена по рецепту весит " + totalMixGr + " грамм, что соотсветсвует " + totalMixKg + " кг");
+        System.out.println("Завтрака спортсмена по рецепту весит " + totalMixGr + " грамм, что соотсветсвует " +
+                totalMixKg + " кг");
 
+        //Задача 7:
+        int allWeight = 7000;
+        int minWeight = 250;
+        int maxWeight = 500;
+        int averageWeight = (minWeight + maxWeight) / 2;
+        System.out.println("Для сброса 7 кг при еждневном похдении на 250 гр потребуется " +
+                (allWeight / minWeight) + " дней");
+        System.out.println("Для сброса 7 кг при еждневном похдении на 500 гр потребуется " +
+                (allWeight / maxWeight) + " дней");
+        System.out.println("Для сброса 7 кг при среднем похдении на " + averageWeight + " гр потребуется " +
+                (allWeight / averageWeight) + " дней");
 
+        //Задача 8:
+        int oldSalaryMisha = 67760;
+        int newSalaryMisha = oldSalaryMisha + ((oldSalaryMisha / 100) * 10);
+        int oldSalaryDenis = 83690;
+        int newSalaryDenis = oldSalaryDenis + ((oldSalaryDenis / 100) * 10);
+        int oldSalaryKristina = 76230;
+        int newSalaryKristina = oldSalaryKristina + ((oldSalaryKristina / 100) * 10);
+        System.out.println("Маша теперь получает " + (newSalaryMisha * 12) + " рублей. Годовой доход вырос на " +
+                ((newSalaryMisha - oldSalaryMisha) * 12) + " рублей");
+        System.out.println("Денис теперь получает " + (newSalaryDenis * 12) + " рублей. Годовой доход вырос на " +
+                ((newSalaryDenis - oldSalaryDenis) * 12) + " рублей");
+        System.out.println("Кристина теперь получает " + (newSalaryKristina * 12) + " рублей. Годовой доход вырос на " +
+                ((newSalaryKristina - oldSalaryKristina) * 12) + " рублей");
 
     }
 }
